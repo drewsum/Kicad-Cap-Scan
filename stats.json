@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T10:31:04Z",
+  "updated": "2026-12-26T09:58:12Z",
   "clones": {
     "total": 0,
-    "since": "2026-12-25",
+    "since": "2026-12-26",
     "uniques_14d": 0,
     "daily": {}
   },
   "release_downloads": {
-    "total": 4,
+    "total": 5,
     "by_release": {
-      "v0.2.0": 3,
+      "v0.2.0": 4,
       "v0.1.0": 1
     }
   }
